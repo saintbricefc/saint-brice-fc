@@ -1,0 +1,17 @@
+name: Alertes R1
+on:
+  push:
+    branches: [main]
+    paths: [live.txt]
+jobs:
+  notif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Envoi
+        env:
+          OS_KEY: ${{ secrets.ONESIGNAL_KEY }}
+        run: |
+          git show HEAD~1:live.txt > old.txt 2>/dev/null || true
+          python3 .github/notif_r1.py old.txt live.txt

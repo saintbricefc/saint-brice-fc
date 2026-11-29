@@ -532,7 +532,7 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
 .cal > details{min-width:0;background:var(--panel);border-radius:32px;padding:20px 24px;box-shadow:0 4px 14px rgba(29,96,55,.15)}
 .cal > details summary h3{margin:0}
 .sq-acc summary h3{font-size:1.45rem;color:var(--forest)}
-.dom{padding-block:22px 4px}.dom .wrap>div{background:#fff;border:3px solid #0b5d2a;border-radius:18px;padding:16px 18px}.dom h2{margin:0 0 4px;font-size:1.6rem;color:#0b5d2a}.dom .dm-sub{margin:0 0 10px;font-size:1.05rem;color:#333}.dm-day{margin:14px 0 6px;font-size:1.25rem;text-transform:capitalize;color:#111}.dm-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}.dm-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 12px;border-radius:12px;background:#f1f6ee;font-size:1.12rem;line-height:1.3}.dm-h{font-size:1.3rem;color:#0b5d2a;min-width:4.2ch}.dm-t{font-weight:800}.dm-o{color:#222}.dm-s{color:#555;font-size:.95rem}.dom .dm-all{display:inline-block;margin-top:12px;font-weight:800;font-size:1.1rem;color:#0b5d2a}</style>
+.dom{padding-block:22px 4px}.dom .wrap>div{background:#fff;border:3px solid #0b5d2a;border-radius:18px;padding:16px 18px}.dom h2{margin:0 0 4px;font-size:1.6rem;color:#0b5d2a}.dom .dm-sub{margin:0 0 10px;font-size:1.05rem;color:#333}.dm-day{margin:14px 0 6px;font-size:1.25rem;text-transform:capitalize;color:#111}.dm-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}.dm-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 12px;border-radius:12px;background:#f1f6ee;font-size:1.12rem;line-height:1.3}.dm-h{font-size:1.3rem;color:#0b5d2a;min-width:4.2ch}.dm-t{font-weight:800}.dm-o{color:#222}.dm-s{color:#555;font-size:.95rem}.dom .dm-all{display:inline-block;margin-top:12px;font-weight:800;font-size:1.1rem;color:#0b5d2a}.r1-alert{margin:14px 0 0;padding:14px 16px;border-radius:16px;background:#0b5d2a;color:#fff}.r1-alert button{font:inherit;font-weight:800;font-size:1.08rem;border:0;border-radius:999px;padding:12px 18px;background:#d7ef5a;color:#0b3d1c;cursor:pointer}.r1-alert button:disabled{background:#fff;color:#0b5d2a;cursor:default}.r1-alert p{margin:8px 0 0;font-size:.98rem;line-height:1.35}</style>
 
 <a class="skip" href="#accueil">Aller au contenu</a>
 <header>
@@ -565,7 +565,7 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
           <div class="hero-btns"><a class="cta" href="resultats">Tous les résultats</a><a class="cta ghost" href="bandeira-cup">Bandeira Cup</a></div>
         </div>
       </div>
-      <aside class="next" aria-label="Prochain match" id="hero-next"></aside>
+      <div><aside class="next" aria-label="Prochain match" id="hero-next"></aside><div class="r1-alert"><button type="button">🔔 Recevoir les alertes de la R1</button><p></p></div></div>
     </div>
   </div>
 
@@ -646,5 +646,5 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
 bt.addEventListener("click",function(){set(!h.classList.contains("open"));});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){set(false);bt.focus();}});document.addEventListener("click",function(e){if(!h.contains(e.target))set(false);});})();</script>
 
 
-</body>
+<script src="notif.js" defer></script></body>
 </html>

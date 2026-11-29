@@ -532,7 +532,7 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
 .cal > details{min-width:0;background:var(--panel);border-radius:32px;padding:20px 24px;box-shadow:0 4px 14px rgba(29,96,55,.15)}
 .cal > details summary h3{margin:0}
 .sq-acc summary h3{font-size:1.45rem;color:var(--forest)}
-</style>
+.dom{padding-block:22px 4px}.dom .wrap>div{background:#fff;border:3px solid #0b5d2a;border-radius:18px;padding:16px 18px}.dom h2{margin:0 0 4px;font-size:1.6rem;color:#0b5d2a}.dom .dm-sub{margin:0 0 10px;font-size:1.05rem;color:#333}.dm-day{margin:14px 0 6px;font-size:1.25rem;text-transform:capitalize;color:#111}.dm-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}.dm-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 12px;border-radius:12px;background:#f1f6ee;font-size:1.12rem;line-height:1.3}.dm-h{font-size:1.3rem;color:#0b5d2a;min-width:4.2ch}.dm-t{font-weight:800}.dm-o{color:#222}.dm-s{color:#555;font-size:.95rem}.dom .dm-all{display:inline-block;margin-top:12px;font-weight:800;font-size:1.1rem;color:#0b5d2a}</style>
 
 <a class="skip" href="#accueil">Aller au contenu</a>
 <header>
@@ -544,6 +544,7 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
     <nav id="menu" aria-label="Navigation principale">
       <a href="club">Le club</a>
       <a href="resultats">Résultats</a>
+      <a href="domicile">Matchs à domicile</a>
       <a href="boutique">Boutique</a>
       <a href="bandeira-cup">Bandeira Cup</a>
       <a href="actualites">Actualités</a>
@@ -567,6 +568,15 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
       <aside class="next" aria-label="Prochain match" id="hero-next"></aside>
     </div>
   </div>
+
+  <section class="dom" aria-labelledby="dom-title" id="dom-home">
+    <div class="wrap"><div>
+      <h2 id="dom-title">Matchs à domicile ce week-end</h2>
+      <p class="dm-sub">Stade Léon Graffin, Saint-Brice-sous-Forêt · entrée libre</p>
+      <div class="dm-body"></div>
+      <a class="dm-all" href="domicile">Tous les matchs à domicile →</a>
+    </div></div>
+  </section>
 
   <section class="weekend" aria-labelledby="wk-title">
     <div class="wrap">
@@ -630,7 +640,7 @@ footer .legal-l{display:inline-block;padding:8px 4px;margin:-8px 0}
 <footer><div class="wrap"><span>© 2026 Saint-Brice Football Club · Association loi 1901 · Affilié FFF n° 527269 · <a class="legal-l" href="mentions-legales">Mentions légales</a></span><span class="soc"><a href="https://www.instagram.com/saintbricefc/" target="_blank" rel="noopener" aria-label="Instagram du Saint-Brice FC"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a><a href="https://www.facebook.com/StBriceOfficiel/" target="_blank" rel="noopener" aria-label="Facebook du Saint-Brice FC"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a></span><span>#SaintBriceFamily</span></div></footer>
 
 <script src="calendriers.js"></script>
-<script src="site.js?v=ee42828f"></script>
+<script src="domicile.js" defer></script><script src="site.js?v=ee42828f"></script>
 <script data-goatcounter="https://saintbricefc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>(function(){var h=document.querySelector("header"),bt=h&&h.querySelector(".burger");if(!bt)return;function set(o){h.classList.toggle("open",o);bt.setAttribute("aria-expanded",o);bt.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu");}
 bt.addEventListener("click",function(){set(!h.classList.contains("open"));});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("open")){set(false);bt.focus();}});document.addEventListener("click",function(e){if(!h.contains(e.target))set(false);});})();</script>

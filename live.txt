@@ -1,8 +1,7 @@
-statut: groupe
+statut: direct
 equipe: Seniors R1
 date: 2026-12-05
-heure: 18h00
 domicile: Mantois 78 FC
 extérieur: Saint-Brice FC
-groupe: Allan Momege, Siyar Lordini, Sofiane Boukhedimi, Mohammed Sangaré, Billy Da Cruz Rocha, Luca Spurio, Keryann Hocq, Sirina Doucouré, Alpha Traoré, Kaïs Hamzaoui, Gilles Lepoittevin, Massil Ouali, Yassine Skira, Ismaël Kumbi Lema
+debut: 18:00:00
 score: 0-0

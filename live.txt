@@ -1,4 +1,4 @@
-statut: direct
+statut: mi-temps
 equipe: Seniors R1
 date: 2026-12-05
 domicile: Mantois 78 FC

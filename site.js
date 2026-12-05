@@ -79,7 +79,7 @@ function render(k){
   var nx=s1&&s1.m.filter(function(m){return m.t;})[0], tb=s1&&s1.tab.filter(function(r){return us(r[1]);})[0];
   var hn=document.getElementById("hero-next");
   if(!hn)return;
-  if(nx){var card='<div class="eyebrow">Prochain match · Seniors R1</div><div class="vs"><span>'+esc(nx.h)+'</span><span>vs</span><span>'+esc(nx.a)+'</span></div><dl><dt>Date</dt><dd>'+fd(nx.d)+' · '+esc(nx.t)+'</dd><dt>Compét.</dt><dd>'+esc(nx.c)+(tb?' · '+tb[0]+'e':'')+'</dd></dl>';
+  if(nx){var card='<div class="eyebrow">Prochain match · Seniors R1</div><div class="vs"><span>'+esc(nx.h)+'</span><span>vs</span><span>'+esc(nx.a)+'</span></div><dl><dt>Date</dt><dd>'+fd(nx.d)+' · '+esc(nx.t)+'</dd><dt>Compét.</dt><dd>'+esc(nx.c)+(function(){var C=window.CALS&&window.CALS.seniors1,j=C&&C.filter(function(x){return x[0]===nx.d;})[0],m=j&&String(j[2]).match(/J(\d+)/);return m?' · Journée '+m[1]:'';})()+'</dd></dl>';
     hn.innerHTML=nx.p?'<details class="nx-acc"><summary>'+card+'<span class="nx-hint">L\u2019avant-match</span></summary><p class="nx-p">'+esc(nx.p)+'</p></details>':card;}else{hn.hidden=true;}
   if(!document.getElementById("wk"))return;
   var all=[];TEAMS.forEach(function(t){t.m.forEach(function(m){if(m.hs!==undefined)all.push({t:t,m:m});});});

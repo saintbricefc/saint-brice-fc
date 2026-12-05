@@ -6,4 +6,5 @@ extérieur: Saint-Brice FC
 debut: 18:00:00
 reprise: 19:10:00
 score: 0-1
-but: Lucas Spuro 45
+but: Luca Spurio 45
+changement: Sirina Doucouré pour Kaïs Hamzaoui 56

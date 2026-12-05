@@ -4,4 +4,5 @@ date: 2026-12-05
 domicile: Mantois 78 FC
 extérieur: Saint-Brice FC
 debut: 18:00:00
-score: 0-0
+score: 0-1
+but: Lucas Spuro 45

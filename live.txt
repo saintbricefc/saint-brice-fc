@@ -1,13 +1,7 @@
-statut: fin
+statut: avant
 equipe: Seniors R1
-date: 2026-11-28
-domicile: Saint-Brice FC
-extérieur: St Leu 95 FC
-debut: 18:03:32
-reprise: 19:08:00
-score: 0-2
-but adv: 43
-but adv: 82
-changement: Kaïs Hamzaoui pour Sofiane Dris 60
-changement: Sirina Doucouré pour Keryann Hocq 66
-changement: Billy Da Cruz Rocha pour Abdoulaye Sy 77
+date: 2026-12-05
+heure: 18h00
+domicile: Mantois 78 FC
+extérieur: Saint-Brice FC
+score: 0-0
